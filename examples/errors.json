@@ -1,0 +1,5 @@
+[
+  {"status": 429, "method": "POST", "endpoint": "/v1/orders", "request_id": "req-demo-001"},
+  {"status": 422, "method": "POST", "endpoint": "/v1/orders"},
+  {"status": 503, "method": "GET", "endpoint": "/v1/catalog"}
+]
